@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+There should be stripes moving from one end to another end, horizontally.
 
 ## How to test
 
-Explain how to use your project
+Connect the pins to VGA and then test
 
 ## External hardware
 

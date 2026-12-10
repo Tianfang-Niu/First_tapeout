@@ -1,10 +1,10 @@
 
 # Tiny Tapeout project information
 project:
-  title:        ""      # NTF VGA tripes
-  author:       ""      # NTF
-  discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  ""      # VGA Playground stripes code
+  title:        "NTF VGA tripes"     # NTF VGA tripes
+  author:       "NTF"                # NTF
+  discord:      "Designer"           # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  description:  "VGA Playground stripes code"      # VGA Playground stripes code
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     25175000       # Clock frequency in Hz (or 0 if not applicable)
 
